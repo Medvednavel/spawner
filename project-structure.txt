@@ -1,0 +1,22 @@
+K8s Container Management UI - Project Structure
+
+Project Root:
+├── package.json              # Project configuration and dependencies
+├── server.js                 # Main server file with API endpoints
+├── README.md                 # Project documentation
+├── LICENSE                   # License information
+├── test.js                   # Test file
+├── public/                   # Static files for web UI
+│   └── index.html            # Main web interface
+└── Documentation:
+    ├── API Endpoints
+    ├── Web UI Features
+    └── Installation Guide
+
+Key Features Implemented:
+1. Web UI for Kubernetes container management
+2. Health checks for containers/pods
+3. REST API endpoints for Kubernetes resources
+4. Container redirection capabilities
+5. Namespace and pod browsing
+6. Real-time health monitoring
